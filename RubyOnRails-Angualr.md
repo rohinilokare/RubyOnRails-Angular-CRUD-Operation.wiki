@@ -34,3 +34,8 @@ ser permanent
 $ echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf
 $ sudo sysctl -p
 </pre>
+
+2. uninstall rails
+ 
+<pre>gem uninstall rails
+gem uninstall railties</pre>
