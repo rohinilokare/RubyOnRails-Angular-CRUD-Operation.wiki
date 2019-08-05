@@ -11,3 +11,26 @@ Welcome to the RubyOnRails-Angular-CRUD-Operation wiki!
 7. bower --version
      1.8.8
 8. bower install angular#1.3.13
+
+
+## issue:
+1. => Booting Puma
+=> Rails 6.0.0.rc2 application starting in development 
+=> Run `rails server --help` for more startup options
+FATAL: Listen error: unable to monitor directories for changes.
+Visit https://github.com/guard/listen/wiki/Increasing-the-amount-of-inotify-watchers for info on how to fix this.
+Exiting
+
+solution.  https://github.com/guard/listen/wiki/Increasing-the-amount-of-inotify-watchers
+commands - cat /proc/sys/fs/inotify/max_user_watches
+
+<pre>
+$sudo sysctl fs.inotify.max_user_watches=524288
+$sudo sysctl -p
+</pre>
+
+ser permanent
+<pre>
+$ echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf
+$ sudo sysctl -p
+</pre>
