@@ -1,5 +1,7 @@
 Welcome to the RubyOnRails-Angular-CRUD-Operation wiki!
 
+used link : https://medium.com/@briganenser/connect-rails-angularjs-618642683205#.kag4f3pjy
+
 1. rails new angular_crud
 2. cd angular_crud/
 3. nano Gemfile
