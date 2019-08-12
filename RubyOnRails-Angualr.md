@@ -10,6 +10,8 @@ https://www.youtube.com/watch?v=fHeK64qGGvE&t=617s
 
 https://stackoverflow.com/questions/30013618/angular-module-run-referenceerror-location-is-not-defined
 
+http://www.javasavvy.com/angularjs-table-form-edit-tutorial/
+
 1. rails new angular_crud
 2. cd angular_crud/
 3. nano Gemfile
