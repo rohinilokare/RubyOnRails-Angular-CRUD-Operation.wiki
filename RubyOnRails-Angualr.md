@@ -4,6 +4,12 @@ used link : https://medium.com/@briganenser/connect-rails-angularjs-618642683205
 
 https://www.nopio.com/blog/angularjs-rubyonrails-tutorial/
 
+https://stackoverflow.com/questions/39998961/find-index-of-the-object-an-array-angularjs
+
+https://www.youtube.com/watch?v=fHeK64qGGvE&t=617s    
+
+https://stackoverflow.com/questions/30013618/angular-module-run-referenceerror-location-is-not-defined
+
 1. rails new angular_crud
 2. cd angular_crud/
 3. nano Gemfile
