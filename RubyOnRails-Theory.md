@@ -19,3 +19,12 @@ Bower is a great dependency manager that's specially created to help you manage 
 ### What is difference between NPM and yarn?
 Yarn is, like NPM, a package manager for Node.JS. It's faster and has more features than NPM. With yarn.lock file (similar to NPM's npm-shrinkwrap.json) all dependencies are locked on the exact version. Yarn uses (fast) proxies and (offline) caching to deliver your modules faster.
 
+
+### Protect_from_forgery
+
+https://medium.com/rubyinside/a-deep-dive-into-csrf-protection-in-rails-19fa0a42c0ef
+
+https://nvisium.com/blog/2014/09/10/understanding-protectfromforgery.html
+
+https://api.rubyonrails.org/classes/ActionController/RequestForgeryProtection/ClassMethods.html
+
