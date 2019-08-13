@@ -12,12 +12,12 @@ https://stackoverflow.com/questions/30013618/angular-module-run-referenceerror-l
 
 http://www.javasavvy.com/angularjs-table-form-edit-tutorial/
 
+https://stackoverflow.com/questions/23963018/rvm-is-not-a-function-selecting-rubies-with-rvm-use-will-not-work
+
 1. rails new angular_crud
 2. cd angular_crud/
 3. nano Gemfile
-
 4.bundle install
-
 5. sudo apt-get install npm
 6. sudo npm install -g bower
 7. bower --version
@@ -51,3 +51,62 @@ $ sudo sysctl -p
  
 <pre>gem uninstall rails
 gem uninstall railties</pre>
+
+**issue:**
+
+1.Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
+
+2.An error occurred while installing ruby-filemagic (0.7.1), and Bundler cannot continue.
+Make sure that `gem install ruby-filemagic -v '0.7.1' --source 'https://rubygems.org/'` succeeds before bundling.
+
+solution:
+
+sudo apt-get install libmagic-dev
+
+**issue**
+
+Traceback (most recent call last):
+bin/rails: No such file or directory @ rb_sysopen - /home/rohini/Git/TreeniProjects/treeni-data-management/config/mongoid.yml (Errno::ENOENT)
+
+solution : created file mongoid.yml inside config....copy data from mongoid.yml.example and paste into created file
+
+
+**issue**
+
+bin/rails: No such file or directory @ rb_sysopen - /home/rohini/Git/TreeniProjects/treeni-data-management/config/redis.yml (Errno::ENOENT)
+
+solution : created file redis.yml 
+
+**issue**
+
+  Your Yarn packages are out of date!
+  Please run `yarn install` to update.
+
+**issue**
+
+rohini@rohini:~/Git/TreeniProjects/treeni-data-management$ rvm list
+=* ruby-2.4.0 [ x86_64 ]
+
+<pre># => - current
+# =* - current && default
+#  * - default</pre>
+rohini@rohini:~/Git/TreeniProjects/treeni-data-management$ `rvm use 2.4.0`
+
+RVM is not a function, selecting rubies with 'rvm use ...' will not work.
+
+You need to change your terminal emulator preferences to allow login shell.
+Sometimes it is required to use `/bin/bash --login` as the command.
+Please visit https://rvm.io/integration/gnome-terminal/ for an example.
+
+solution: 
+
+rohini@rohini:~/Git/TreeniProjects/treeni-data-management$ <pre>source ~/.rvm/scripts/rvm</pre>
+
+rohini@rohini:~/Git/TreeniProjects/treeni-data-management$ `rvm use 2.4.0`
+
+rohini@rohini:~/Git/TreeniProjects/treeni-data-management$ `bundle install`
+
+
+
+
+
