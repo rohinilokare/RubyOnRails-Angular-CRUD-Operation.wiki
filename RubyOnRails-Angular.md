@@ -14,7 +14,10 @@ http://www.javasavvy.com/angularjs-table-form-edit-tutorial/
 
 https://stackoverflow.com/questions/23963018/rvm-is-not-a-function-selecting-rubies-with-rvm-use-will-not-work
 
+**install redis :**
 https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-redis-on-ubuntu-18-04
+
+
 
 1. rails new angular_crud
 2. cd angular_crud/
